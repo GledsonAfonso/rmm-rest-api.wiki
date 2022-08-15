@@ -30,7 +30,7 @@
 }
 ```
 
-- `services` will always start as an empty array, since is a new device
+- `services` will always start as an empty array, since it's a new device that has been added
 
 Keep in mind that:
 
