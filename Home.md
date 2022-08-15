@@ -10,6 +10,6 @@ For information about the application endpoints, see here:
 
 
 <!--- External Links --->
-[device-endpoints]: https://github.com/
-[service-endpoints]: https://github.com/
-[cost-endpoints]: https://github.com/
+[device-endpoints]: https://github.com/GledsonAfonso/rmm-rest-api/wiki/Device
+[service-endpoints]: https://github.com/GledsonAfonso/rmm-rest-api/wiki/Service
+[cost-endpoints]: https://github.com/GledsonAfonso/rmm-rest-api/wiki/Cost
