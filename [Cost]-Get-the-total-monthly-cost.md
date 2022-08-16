@@ -1,8 +1,8 @@
 ## Resource: `/cost`
 
-| Method | Action                 | Header                             | Response       |
-| ------ | ---------------------- | ---------------------------------- | -------------- |
-| GET    | get total monthly cost | ["Content-Type: application/json"] | [#](#response) |
+| Method | Action                     | Header                             | Response       |
+| ------ | -------------------------- | ---------------------------------- | -------------- |
+| GET    | get the total monthly cost | ["Content-Type: application/json"] | [#](#response) |
 
 #
 
