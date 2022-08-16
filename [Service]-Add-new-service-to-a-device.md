@@ -16,7 +16,7 @@
 ```
 
 - `type` can be any of the following: `antivirus`, `backup`, `psa`, or `screen-share`
-- `device` should be the id of an exisint device
+- `device` should be the id of an existing device
 
 #
 
@@ -34,4 +34,4 @@
 Keep in mind that:
 
 - In the case of success, an HTTP status code of `201` should be expected with the above response body
-- In the case of incorrect use of `type`, or trying to add duplicates, an HTTP status code of `400` should be expected, with a common Spring error message body template as a response
+- In the case of incorrect use of `type`, or trying to add duplicates, an HTTP status code of `400` should be expected, with a common Spring error message body as a response
