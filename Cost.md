@@ -1,6 +1,6 @@
 ## Endpoints
 
-* [Get total monthly cost][get-cost]
+* [Get the total monthly cost][get-cost]
 
 <!-- External links -->
 [get-cost]: https://github.com/GledsonAfonso/rmm-rest-api/wiki/%5BCost%5D-Get-total-monthly-cost
